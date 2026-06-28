@@ -1,0 +1,22 @@
+{
+  "name": "port-cleaner-lite",
+  "version": "0.1.0",
+  "description": "Find and safely free busy development ports from the terminal.",
+  "type": "module",
+  "bin": {
+    "port-cleaner-lite": "src/index.js",
+    "pclean": "src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node src/index.js --help && node src/index.js --version && npm pack --dry-run"
+  },
+  "keywords": ["cli", "port", "developer-tools", "nodejs", "productivity", "dev-server"],
+  "author": "Funny HCat",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["src", "README.md", "LICENSE", "CHANGELOG.md", "examples", "assets"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/port-cleaner-lite.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/port-cleaner-lite/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/port-cleaner-lite#readme"
+}

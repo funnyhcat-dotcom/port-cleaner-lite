@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "free:dev-port": "port-cleaner-lite 3000 --kill --yes",
+    "check:ports": "port-cleaner-lite 3000,5173 --json"
+  }
+}
